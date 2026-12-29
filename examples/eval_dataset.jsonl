@@ -1,0 +1,10 @@
+{"query_id": "q01", "query": "What triggers Alarm E-101 and what must be checked before resetting?", "answerable": true, "gt_chunk_ids": ["sec_e101"], "required_keywords": ["45 W", "J4"]}
+{"query_id": "q02", "query": "What is the maximum allowable leak-up rate after resolving Alarm E-108?", "answerable": true, "gt_chunk_ids": ["sec_e108"], "required_keywords": ["1.5 mTorr/min", "IPA"]}
+{"query_id": "q03", "query": "On ETCH-X200, when should MFC-2 cartridge be replaced for Alarm E-204?", "answerable": true, "gt_chunk_ids": ["sec_e204"], "required_keywords": ["0.8%", "replace"]}
+{"query_id": "q04", "query": "For Alarm E-309 on ETCH-X300, what valve should be isolated and what is the backpressure limit?", "answerable": true, "gt_chunk_ids": ["sec_e309"], "required_keywords": ["V3", "15 kPa"]}
+{"query_id": "q05", "query": "What clamping voltage range and helium flow limit apply to Alarm E-412?", "answerable": true, "gt_chunk_ids": ["sec_e412"], "required_keywords": ["450 V", "12.0 sccm"]}
+{"query_id": "q06", "query": "When should the chiller mixed-bed resin filter be replaced?", "answerable": true, "gt_chunk_ids": ["sec_chiller"], "required_keywords": ["2.0 MOhm-cm", "80 kPa"]}
+{"query_id": "q07", "query": "What is the troubleshooting procedure for Alarm E-999 plasma arc fault?", "answerable": false, "gt_chunk_ids": [], "required_keywords": []}
+{"query_id": "q08", "query": "What is the torque specification in N-m for the ETCH-X500 cryopump flange bolts?", "answerable": false, "gt_chunk_ids": [], "required_keywords": []}
+{"query_id": "q09", "query": "Does the manual specify firmware upgrade steps for Controller Board v5.1?", "answerable": false, "gt_chunk_ids": [], "required_keywords": []}
+{"query_id": "q10", "query": "What is the allowed helium backside pressure for ETCH-X400 cryo-etch mode at -40 C?", "answerable": false, "gt_chunk_ids": [], "required_keywords": []}
